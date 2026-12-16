@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102f29">
+  <meta name="description" content="Choose a fitness programme and track your progress with FitTrack.">
+  <title>FitTrack | Choose your workout</title>
+  <link rel="stylesheet" href="style (1) (2).css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" data-route="home"><span class="brand-mark">F</span> fit<span>track</span></a>
+    <nav class="main-nav">
+      <a class="active" data-route="home" data-nav="home">Home</a>
+      <a data-route="home" data-scroll="programmes" data-nav="programmes">Programmes</a>
+      <a data-route="home" data-scroll="progress" data-nav="progress">My progress</a>
+      <a data-route="walking" data-nav="walking">
+        <img class="nav-thumb" src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=120&q=80" alt="">
+        Walking
+      </a>
+      <a data-route="cycling" data-nav="cycling">
+        <img class="nav-thumb" src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=120&q=80" alt="">
+        Cycling
+      </a>
+      <a data-route="stretching" data-nav="stretching">
+        <img class="nav-thumb" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=120&q=80" alt="">
+        Stretching
+      </a>
+      <a data-route="dancing" data-nav="dancing">
+        <img class="nav-thumb" src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=120&q=80" alt="">
+        Dancing
+      </a>
+    </nav>
+    <a class="header-cta" data-route="home" data-scroll="programmes">Choose workout <span>↗</span></a>
+  </header>
+
+  <main>
+    <!-- ==================== HOME VIEW ==================== -->
+    <div id="view-home" class="page-view active-view">
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow"><span></span> YOUR PERSONAL FITNESS SPACE</p>
+          <h1>Small steps.<br><em>Stronger you.</em></h1>
+          <p class="hero-copy">Choose the movement that matches your energy today. Jump straight into Walking, Cycling, Stretching, or Dancing to log sessions and watch your consistency grow.</p>
+          <div class="hero-actions">
+            <a class="button button-light" data-route="home" data-scroll="programmes">Explore programmes <span>→</span></a>
+            <a class="button button-outline" data-route="home" data-scroll="progress">View my progress</a>
+          </div>
+
+          <div class="hero-quick-picks">
+            <span class="quick-picks-label">JUMP RIGHT IN — SELECT AN ACTIVITY</span>
+            <div class="quick-pills">
+              <a class="activity-pill" data-route="walking">
+                <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=120&q=80" alt="Walking">
+                Walking
+              </a>
+              <a class="activity-pill" data-route="cycling">
+                <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=120&q=80" alt="Cycling">
+                Cycling
+              </a>
+              <a class="activity-pill" data-route="stretching">
+                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=120&q=80" alt="Stretching">
+                Stretching
+              </a>
+              <a class="activity-pill" data-route="dancing">
+                <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=120&q=80" alt="Dancing">
+                Dancing
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-label="Featured fitness activities">
+          <div class="hero-floating-badge">
+            <span class="mini-check">✓</span>
+            <div>
+              <strong>Saved on this device</strong>
+              <small>4 programmes ready to track</small>
+            </div>
+          </div>
+
+          <a class="showcase-tile tile-main" data-route="walking" aria-label="Start Walking programme">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=85" alt="Outdoor walking and jogging">
+            <div class="tile-caption">
+              <div>
+                <small>01 / LOW IMPACT</small>
+                <strong>Walking</strong>
+              </div>
+              <span class="tile-arrow">↗</span>
+            </div>
+          </a>
+
+          <a class="showcase-tile" data-route="cycling" aria-label="Start Cycling programme">
+            <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=700&q=85" alt="Cycling endurance ride">
+            <div class="tile-caption">
+              <div>
+                <small>02 / ENDURANCE</small>
+                <strong>Cycling</strong>
+              </div>
+              <span class="tile-arrow">↗</span>
+            </div>
+          </a>
+
+          <a class="showcase-tile" data-route="dancing" aria-label="Start Dancing programme">
+            <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=700&q=85" alt="Energetic dance workout">
+            <div class="tile-caption">
+              <div>
+                <small>04 / FULL BODY</small>
+                <strong>Dancing</strong>
+              </div>
+              <span class="tile-arrow">↗</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="overview section-wrap" id="progress">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR ACTIVITY AT A GLANCE</p>
+            <h2>Progress starts here</h2>
+          </div>
+          <p class="section-intro">Your totals update whenever you save a workout in any programme.</p>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card">
+            <span class="stat-icon">↗</span>
+            <div>
+              <p>Total sessions</p>
+              <strong id="totalSessions">0</strong>
+              <small>Workouts recorded</small>
+            </div>
+          </article>
+          <article class="stat-card">
+            <span class="stat-icon">◷</span>
+            <div>
+              <p>Minutes active</p>
+              <strong id="totalMinutes">0</strong>
+              <small>Total exercise time</small>
+            </div>
+          </article>
+          <article class="stat-card">
+            <span class="stat-icon">◎</span>
+            <div>
+              <p>Activities tried</p>
+              <strong id="activitiesTried">0</strong>
+              <small>Different programmes</small>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="plans-section section-wrap" id="programmes">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PICK YOUR MOVEMENT</p>
+            <h2>Choose a fitness programme</h2>
+          </div>
+          <p class="section-intro">Tap any card or activity button to enter that programme and log your workout session.</p>
+        </div>
+        <div class="plan-grid">
+          <a class="plan-card walking-card" data-route="walking" aria-label="Open Walking programme">
+            <div class="plan-visual visual-walk" style="background-image:url(https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=85)">
+              <span class="visual-badge">↗</span>
+              <span class="visual-label">01 / LOW IMPACT</span>
+            </div>
+            <div class="plan-body">
+              <div class="plan-meta"><span>Cardio</span><span>Beginner friendly</span></div>
+              <h3>Walking</h3>
+              <p>Build a steady routine with manageable walks and gradual distance goals.</p>
+              <span class="plan-link">
+                <span class="plan-link-left">
+                  <img class="btn-activity-photo" src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=120&q=80" alt="">
+                  <span>Enter walking programme</span>
+                </span>
+                <span>→</span>
+              </span>
+            </div>
+          </a>
+
+          <a class="plan-card cycling-card" data-route="cycling" aria-label="Open Cycling programme">
+            <div class="plan-visual visual-cycle" style="background-image:url(https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=800&q=85)">
+              <span class="visual-badge">⌁</span>
+              <span class="visual-label">02 / ENDURANCE</span>
+            </div>
+            <div class="plan-body">
+              <div class="plan-meta"><span>Cardio</span><span>All levels</span></div>
+              <h3>Cycling</h3>
+              <p>Improve stamina and enjoy active time on a bicycle or stationary bike.</p>
+              <span class="plan-link">
+                <span class="plan-link-left">
+                  <img class="btn-activity-photo" src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=120&q=80" alt="">
+                  <span>Enter cycling programme</span>
+                </span>
+                <span>→</span>
+              </span>
+            </div>
+          </a>
+
+          <a class="plan-card stretching-card" data-route="stretching" aria-label="Open Stretching programme">
+            <div class="plan-visual visual-stretch" style="background-image:url(https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=85)">
+              <span class="visual-badge">✳</span>
+              <span class="visual-label">03 / MOBILITY</span>
+            </div>
+            <div class="plan-body">
+              <div class="plan-meta"><span>Flexibility</span><span>Beginner friendly</span></div>
+              <h3>Stretching</h3>
+              <p>Support mobility and flexibility with calm, controlled movements.</p>
+              <span class="plan-link">
+                <span class="plan-link-left">
+                  <img class="btn-activity-photo" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=120&q=80" alt="">
+                  <span>Enter stretching programme</span>
+                </span>
+                <span>→</span>
+              </span>
+            </div>
+          </a>
+
+          <a class="plan-card dancing-card" data-route="dancing" aria-label="Open Dancing programme">
+            <div class="plan-visual visual-dance" style="background-image:url(https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=800&q=85)">
+              <span class="visual-badge">♫</span>
+              <span class="visual-label">04 / FULL BODY</span>
+            </div>
+            <div class="plan-body">
+              <div class="plan-meta"><span>Movement</span><span>All levels</span></div>
+              <h3>Dancing</h3>
+              <p>Make fitness enjoyable with music, rhythm and energetic movement.</p>
+              <span class="plan-link">
+                <span class="plan-link-left">
+                  <img class="btn-activity-photo" src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=120&q=80" alt="">
+                  <span>Enter dancing programme</span>
+                </span>
+                <span>→</span>
+              </span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="contact-section section-wrap">
+        <div>
+          <p class="eyebrow">KEEP GOING</p>
+          <h2>Make every move count.</h2>
+          <p>Stay consistent, listen to your body and celebrate every bit of progress.</p>
+        </div>
+        <a class="button button-light" href="mailto:fitness@gmail.com">Contact the team <span>↗</span></a>
+      </section>
+    </div>
+
+    <!-- ==================== WALKING VIEW ==================== -->
+    <div id="view-walking" class="page-view">
+      <section class="activity-hero">
+        <div>
+          <p class="eyebrow">FITNESS PROGRAMME 01 / LOW IMPACT</p>
+          <h1>Walking<br><em>starts here.</em></h1>
+          <p>Build a steady routine with manageable walks and gradual distance goals. Record each session below and build a consistent history over time.</p>
+        </div>
+        <div class="activity-photo" role="img" aria-label="Walking fitness activity" style="background-image:linear-gradient(180deg,#102f2910,#102f2940),url(https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=1100&q=85)"></div>
+      </section>
+      <section class="activity-main">
+        <a class="back-link" data-route="home" data-scroll="programmes">← Back to all fitness programmes</a>
+        <article class="tracker-card" data-workout="walking">
+          <div class="tracker-heading">
+            <div class="tracker-icon icon-walk">
+              <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=160&q=80" alt="Walking">
+            </div>
+            <div>
+              <p class="eyebrow">YOUR PERSONAL WORKOUT LOG</p>
+              <h3>Walking tracker</h3>
+              <p>Record your session and review your walking history.</p>
+            </div>
+            <span class="tracker-total"><strong id="walkingSessions">0</strong><small>sessions</small></span>
+          </div>
+          <div class="tracker-content">
+            <form class="workout-form" data-form="walking">
+              <label>Duration (minutes)<input type="number" name="duration" min="1" step="1" placeholder="e.g. 30" required></label>
+              <label>Date<input type="date" name="date" required></label>
+              <label class="form-wide">Notes (optional)<input type="text" name="notes" maxlength="120" placeholder="Distance, route or how you felt"></label>
+              <button type="submit">
+                <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=100&q=80" alt="">
+                Save walking session <span>→</span>
+              </button>
+              <p class="form-message" aria-live="polite"></p>
+            </form>
+            <div class="history-panel">
+              <div class="history-title">
+                <h4>Walking history</h4>
+                <button class="clear-button" type="button" data-clear="walking">Clear history</button>
+              </div>
+              <ul id="walkingHistory" class="history-list">
+                <li class="empty-history">No walking sessions recorded yet.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <p class="activity-tip">Tip: Start at a comfortable level, increase activity gradually and take rest when needed. Your saved sessions are stored in this browser on this device.</p>
+      </section>
+    </div>
+
+    <!-- ==================== CYCLING VIEW ==================== -->
+    <div id="view-cycling" class="page-view">
+      <section class="activity-hero">
+        <div>
+          <p class="eyebrow">FITNESS PROGRAMME 02 / ENDURANCE</p>
+          <h1>Cycling<br><em>starts here.</em></h1>
+          <p>Improve stamina and enjoy active time on a bicycle or stationary bike. Record each session below and build a consistent history over time.</p>
+        </div>
+        <div class="activity-photo" role="img" aria-label="Cycling fitness activity" style="background-image:linear-gradient(180deg,#102f2910,#102f2940),url(https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=1100&q=85)"></div>
+      </section>
+      <section class="activity-main">
+        <a class="back-link" data-route="home" data-scroll="programmes">← Back to all fitness programmes</a>
+        <article class="tracker-card" data-workout="cycling">
+          <div class="tracker-heading">
+            <div class="tracker-icon icon-cycle">
+              <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=160&q=80" alt="Cycling">
+            </div>
+            <div>
+              <p class="eyebrow">YOUR PERSONAL WORKOUT LOG</p>
+              <h3>Cycling tracker</h3>
+              <p>Record your session and review your cycling history.</p>
+            </div>
+            <span class="tracker-total"><strong id="cyclingSessions">0</strong><small>sessions</small></span>
+          </div>
+          <div class="tracker-content">
+            <form class="workout-form" data-form="cycling">
+              <label>Duration (minutes)<input type="number" name="duration" min="1" step="1" placeholder="e.g. 45" required></label>
+              <label>Date<input type="date" name="date" required></label>
+              <label class="form-wide">Notes (optional)<input type="text" name="notes" maxlength="120" placeholder="Distance, route or how you felt"></label>
+              <button type="submit">
+                <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=100&q=80" alt="">
+                Save cycling session <span>→</span>
+              </button>
+              <p class="form-message" aria-live="polite"></p>
+            </form>
+            <div class="history-panel">
+              <div class="history-title">
+                <h4>Cycling history</h4>
+                <button class="clear-button" type="button" data-clear="cycling">Clear history</button>
+              </div>
+              <ul id="cyclingHistory" class="history-list">
+                <li class="empty-history">No cycling sessions recorded yet.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <p class="activity-tip">Tip: Start at a comfortable level, increase activity gradually and take rest when needed. Your saved sessions are stored in this browser on this device.</p>
+      </section>
+    </div>
+
+    <!-- ==================== STRETCHING VIEW ==================== -->
+    <div id="view-stretching" class="page-view">
+      <section class="activity-hero">
+        <div>
+          <p class="eyebrow">FITNESS PROGRAMME 03 / MOBILITY</p>
+          <h1>Stretching<br><em>starts here.</em></h1>
+          <p>Support mobility and flexibility with calm, controlled movements. Record each session below and build a consistent history over time.</p>
+        </div>
+        <div class="activity-photo" role="img" aria-label="Stretching fitness activity" style="background-image:linear-gradient(180deg,#102f2910,#102f2940),url(https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1100&q=85)"></div>
+      </section>
+      <section class="activity-main">
+        <a class="back-link" data-route="home" data-scroll="programmes">← Back to all fitness programmes</a>
+        <article class="tracker-card" data-workout="stretching">
+          <div class="tracker-heading">
+            <div class="tracker-icon icon-stretch">
+              <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=160&q=80" alt="Stretching">
+            </div>
+            <div>
+              <p class="eyebrow">YOUR PERSONAL WORKOUT LOG</p>
+              <h3>Stretching tracker</h3>
+              <p>Record your session and review your stretching history.</p>
+            </div>
+            <span class="tracker-total"><strong id="stretchingSessions">0</strong><small>sessions</small></span>
+          </div>
+          <div class="tracker-content">
+            <form class="workout-form" data-form="stretching">
+              <label>Duration (minutes)<input type="number" name="duration" min="1" step="1" placeholder="e.g. 15" required></label>
+              <label>Date<input type="date" name="date" required></label>
+              <label class="form-wide">Notes (optional)<input type="text" name="notes" maxlength="120" placeholder="Stretches completed or how you felt"></label>
+              <button type="submit">
+                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=100&q=80" alt="">
+                Save stretching session <span>→</span>
+              </button>
+              <p class="form-message" aria-live="polite"></p>
+            </form>
+            <div class="history-panel">
+              <div class="history-title">
+                <h4>Stretching history</h4>
+                <button class="clear-button" type="button" data-clear="stretching">Clear history</button>
+              </div>
+              <ul id="stretchingHistory" class="history-list">
+                <li class="empty-history">No stretching sessions recorded yet.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <p class="activity-tip">Tip: Start at a comfortable level, increase activity gradually and take rest when needed. Your saved sessions are stored in this browser on this device.</p>
+      </section>
+    </div>
+
+    <!-- ==================== DANCING VIEW ==================== -->
+    <div id="view-dancing" class="page-view">
+      <section class="activity-hero">
+        <div>
+          <p class="eyebrow">FITNESS PROGRAMME 04 / FULL BODY</p>
+          <h1>Dancing<br><em>starts here.</em></h1>
+          <p>Make fitness enjoyable with music, rhythm and energetic movement. Record each session below and build a consistent history over time.</p>
+        </div>
+        <div class="activity-photo" role="img" aria-label="Dancing fitness activity" style="background-image:linear-gradient(180deg,#102f2910,#102f2940),url(https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=1100&q=85)"></div>
+      </section>
+      <section class="activity-main">
+        <a class="back-link" data-route="home" data-scroll="programmes">← Back to all fitness programmes</a>
+        <article class="tracker-card" data-workout="dancing">
+          <div class="tracker-heading">
+            <div class="tracker-icon icon-dance">
+              <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=160&q=80" alt="Dancing">
+            </div>
+            <div>
+              <p class="eyebrow">YOUR PERSONAL WORKOUT LOG</p>
+              <h3>Dancing tracker</h3>
+              <p>Record your session and review your dancing history.</p>
+            </div>
+            <span class="tracker-total"><strong id="dancingSessions">0</strong><small>sessions</small></span>
+          </div>
+          <div class="tracker-content">
+            <form class="workout-form" data-form="dancing">
+              <label>Duration (minutes)<input type="number" name="duration" min="1" step="1" placeholder="e.g. 30" required></label>
+              <label>Date<input type="date" name="date" required></label>
+              <label class="form-wide">Notes (optional)<input type="text" name="notes" maxlength="120" placeholder="Dance style, music or how you felt"></label>
+              <button type="submit">
+                <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=100&q=80" alt="">
+                Save dancing session <span>→</span>
+              </button>
+              <p class="form-message" aria-live="polite"></p>
+            </form>
+            <div class="history-panel">
+              <div class="history-title">
+                <h4>Dancing history</h4>
+                <button class="clear-button" type="button" data-clear="dancing">Clear history</button>
+              </div>
+              <ul id="dancingHistory" class="history-list">
+                <li class="empty-history">No dancing sessions recorded yet.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <p class="activity-tip">Tip: Start at a comfortable level, increase activity gradually and take rest when needed. Your saved sessions are stored in this browser on this device.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" data-route="home"><span class="brand-mark">F</span> fit<span>track</span></a>
+    <p>© 2026 FitTrack Fitness Management. Keep moving forward.</p>
+    <a id="backToTop">Back to top ↑</a>
+  </footer>
+
+  <script>
+    (() => {
+      const types = ['walking', 'cycling', 'stretching', 'dancing'];
+      const key = 'fittrack-workout-records-v1';
+      let records;
+      try { records = JSON.parse(localStorage.getItem(key) || '{}'); } catch { records = {}; }
+      types.forEach(t => { if (!Array.isArray(records[t])) records[t] = []; });
+
+      const save = () => localStorage.setItem(key, JSON.stringify(records));
+      const safe = value => String(value).replace(/[&<>"']/g, c => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;'
+      }[c]));
+
+      const renderHistory = type => {
+        const list = document.getElementById(type + 'History');
+        const count = document.getElementById(type + 'Sessions');
+        if (count) count.textContent = records[type].length;
+        if (!list) return;
+        if (!records[type].length) {
+          list.innerHTML = `<li class="empty-history">No ${type} sessions recorded yet.</li>`;
+          return;
+        }
+        list.innerHTML = records[type].slice().reverse().map((s, i) => `
+          <li class="history-entry">
+            <span class="history-date">${safe(s.date)}</span>
+            <span class="history-duration">${safe(s.duration)} min</span>
+            <span class="history-notes">${safe(s.notes || 'Workout completed')}</span>
+            <button type="button" class="delete-entry" data-delete="${type}" data-index="${records[type].length - 1 - i}" aria-label="Delete session">×</button>
+          </li>
+        `).join('');
+      };
+
+      const renderSummary = () => {
+        const all = types.flatMap(t => records[t]);
+        const values = {
+          totalSessions: all.length,
+          totalMinutes: all.reduce((n, s) => n + Number(s.duration || 0), 0),
+          activitiesTried: types.filter(t => records[t].length).length
+        };
+        Object.entries(values).forEach(([id, value]) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = value;
+        });
+      };
+
+      const render = () => {
+        types.forEach(renderHistory);
+        renderSummary();
+      };
+
+      // Single-Page Application Navigation & View Switching
+      const views = ['home', 'walking', 'cycling', 'stretching', 'dancing'];
+      const switchView = (route, scrollTarget = null) => {
+        if (!views.includes(route)) route = 'home';
+
+        views.forEach(v => {
+          const el = document.getElementById('view-' + v);
+          if (el) el.classList.toggle('active-view', v === route);
+        });
+
+        document.querySelectorAll('.main-nav a').forEach(link => {
+          const navName = link.dataset.nav;
+          if (scrollTarget && navName === scrollTarget) {
+            link.classList.add('active');
+          } else if (!scrollTarget && navName === route) {
+            link.classList.add('active');
+          } else {
+            link.classList.remove('active');
+          }
+        });
+
+        document.querySelectorAll('.form-message').forEach(msg => {
+          msg.textContent = '';
+          msg.classList.remove('error-message');
+        });
+
+        if (scrollTarget) {
+          const targetEl = document.getElementById(scrollTarget);
+          if (targetEl) {
+            targetEl.scrollIntoView({ behavior: 'smooth' });
+            return;
+          }
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      document.addEventListener('click', event => {
+        const routeTrigger = event.target.closest('[data-route]');
+        if (routeTrigger) {
+          event.preventDefault();
+          const route = routeTrigger.dataset.route;
+          const scrollTarget = routeTrigger.dataset.scroll || null;
+          switchView(route, scrollTarget);
+          return;
+        }
+
+        if (event.target.closest('#backToTop')) {
+          event.preventDefault();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+
+        const del = event.target.closest('[data-delete]');
+        if (del) {
+          const t = del.dataset.delete;
+          records[t].splice(Number(del.dataset.index), 1);
+          save();
+          render();
+          return;
+        }
+
+        const clear = event.target.closest('[data-clear]');
+        if (clear) {
+          const t = clear.dataset.clear;
+          if (records[t].length && confirm(`Clear all ${t} records? This cannot be undone.`)) {
+            records[t] = [];
+            save();
+            render();
+          }
+        }
+      });
+
+      document.querySelectorAll('.workout-form').forEach(form => {
+        const type = form.dataset.form;
+        if (!types.includes(type)) return;
+        form.elements.date.value = new Date().toLocaleDateString('en-CA');
+        form.addEventListener('submit', event => {
+          event.preventDefault();
+          const duration = Number(form.elements.duration.value);
+          const date = form.elements.date.value;
+          const notes = form.elements.notes.value.trim();
+          const message = form.querySelector('.form-message');
+
+          if (!Number.isInteger(duration) || duration < 1 || !date) {
+            message.textContent = 'Enter a valid duration and date.';
+            message.classList.add('error-message');
+            return;
+          }
+
+          records[type].push({ duration, date, notes });
+          save();
+          render();
+          form.reset();
+          form.elements.date.value = new Date().toLocaleDateString('en-CA');
+          message.classList.remove('error-message');
+          message.textContent = `Your ${type} session has been saved.`;
+        });
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
